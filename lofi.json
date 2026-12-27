@@ -1,7 +1,8 @@
 {
   "name": "LOFI",
   "symbol": "LOFI",
-  "description": "Lofi, a small cat with a glowing tail, runs with the whole meme coin market. Watch her live.",
+  "description": "LOFI, a small cat with a glowing tail, runs with the whole meme coin market. Watch her live.",
   "image": "https://raw.githubusercontent.com/Smashtus/lofi/main/lofi.png",
-  "showName": true
+  "showName": true,
+  "website": "https://www.tiktok.com/@lofithecoin/live"
 }
